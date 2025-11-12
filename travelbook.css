@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #fff;
+
+}
+
+ul {
+    gap: 60px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+
+}
+
+li {
+    list-style: none;
+    font-size: large;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url(https://media.discordapp.net/attachments/1432657269807513600/1435191347907657738/backpack-mountain.webp?ex=690c6319&is=690b1199&hm=60f8c2ed34b76f001fd3de71d442aa8673de4eb136796728bf3fe203102a31d3&=&format=webp&width=1521&height=856);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.hero__introduction {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-size: 1.5em;
+}
+
+/* 
+.container {
+    font-size: 1.6em;
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+    display: inline-block;
+    vertical-align: right;
+
+} */
+
+.next__container {
+    font-size: 1.2em;
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0F4C81;
+    gap: 24px;
+    text-align: center;
+}
+
+.hey {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+.presentation p {
+    max-width: 50%;
+    font-family: "Open Sans", sans-serif;
+}
+
+.logo__travel {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+}
+
+.logo__travel {
+    height: 10px;
+}
+
+.welcome {
+    height: 100vh;
+    font-family: "Open Sans", sans-serif;
+
+    /* font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings: "wdth" 100; */
+
+}
+
+
+.pays {
+    background-color: #042746;
+    height: 100vh;
+}
+
+.australie,
+.caledonie,
+.japon {
+    padding-left: 100px;
+    padding-right: 400px;
+    
+}
+
+.title__content {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.6em;
+
+
+}
+
+.text__content {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.2em;
+}
+
+.country__content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+
+.title__content {
+    display: inline;
+    vertical-align: bottom;
+}
+
+.text__content {
+
+    border-top: 2px solid rgb(255, 255, 255);
+
+}
+
+
+footer {
+    background-color: #0F4C81;
+    font-size: 2rem;
+
+}
+
+.footer__logo-container {
+    display: flex;
+    
+}
+
+.contact {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tel,
+.email {
+    font-size: 0.7em;
+}
+
+.contact__us,
+.follow__me {
+    font-size: 1.2em;
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.footer_RS {
+    height: 80px;
+    width: 80px;
+}
+
+.footer__link {
+    height: 80px;
+}
+
+.artinfo {
+    font-size: 0.5em;
+    text-align: center;
+    border-top: 1px solid grey
+}
+
+.arrow__back {
+    height: 60px;
+    width: 60px;
+    float: right;
+    bottom: 20px;
+}
